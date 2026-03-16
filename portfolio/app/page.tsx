@@ -9,9 +9,9 @@ import About from "@/components/About";
 import Experience from "@/components/Experience";
 import Contact from "@/components/Contact";
 import Feedbacks from "@/components/Feedbacks";
-import StarsCanvas from "@/components/StarsCanvas";
 import Works from "@/components/Works";
 import Tech from "@/components/Tech";
+import StarsCanvas from "@/components/canvas/Stars";
 
 export default function Home() {
   return (

@@ -2,8 +2,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./app/**/*.{js,ts,jsx,tsx}", // if using Next.js App Router
-    "./pages/**/*.{js,ts,jsx,tsx}", // if using Pages Router
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",   // covers app, pages, components
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",   // fallback if src not used
     "./components/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
