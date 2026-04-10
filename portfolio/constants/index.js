@@ -8,20 +8,16 @@ import {
   html,
   css,
   reactjs,
-  redux,
   tailwind,
   nodejs,
-  mongodb,
+  heidisql,
   git,
   figma,
-  docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
-  tripguide,
+  fontys,
+  huygensLyceum,
+  wetzels,
+  wrapxperience,
+  gelukshuys,
   threejs,
 } from "@/public/assets";
 
@@ -54,7 +50,7 @@ const services = [
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "UX UI Designer",
     icon: creator,
   },
 ];
@@ -81,10 +77,6 @@ const technologies = [
     icon: reactjs,
   },
   {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
     name: "Tailwind CSS",
     icon: tailwind,
   },
@@ -93,8 +85,8 @@ const technologies = [
     icon: nodejs,
   },
   {
-    name: "MongoDB",
-    icon: mongodb,
+    name: "HeidiSQL",
+    icon: heidisql,
   },
   {
     name: "Three JS",
@@ -108,19 +100,38 @@ const technologies = [
     name: "figma",
     icon: figma,
   },
-  {
-    name: "docker",
-    icon: docker,
-  },
 ];
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: starbucks,
+    title: "HAVO NT & NG",
+    company_name: "Huygens Lyceum",
+    icon: huygensLyceum,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "2017 - 2023",
+    points: [
+      "I did a combination of classes so I had both the NT and NG profile. I had a lot of fun doing this and I learned a lot about different subjects.",
+    ],
+  },
+  {
+    title: "Media design",
+    company_name: "Fontys Hogeschool",
+    icon: fontys,
+    iconBg: "#673366",
+    date: "2023 - 2025",
+    points: [
+      "Learning about UX and UI design and how to create user-friendly interfaces.",
+      "Learned about the iterative design process and how to create prototypes and test them with users.",
+      "Practicing my design skills by creating brand guides and designing websites and applications.",
+      "Working on my 3D modeling skills in Blender and creating 3D assets for use in my designs.",
+    ],
+  },
+  {
+    title: "Front end Developer",
+    company_name: "Fontys Hogeschool",
+    icon: fontys,
+    iconBg: "#673366",
+    date: "2025 - 2026",
     points: [
       "Developing and maintaining web applications using React.js and other related technologies.",
       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
@@ -129,44 +140,17 @@ const experiences = [
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    title: "Immersive Experience Design",
+    company_name: "Fontys Hogeschool",
+    icon: fontys,
+    iconBg: "#673366",
+    date: "2026 - 2027",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Learning about immersive experience design and how to create engaging and interactive experiences using technologies such as virtual reality and augmented reality.",
+      "Practicing my design skills by creating prototypes and testing them with users.",
+      "Working on my 3D modeling skills in Blender and creating 3D assets for use in my designs.",
     ],
-  },
-  {
-    title: "Web Developer",
-    company_name: "Shopify",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
+  }
 ];
 
 const testimonials = [
@@ -198,16 +182,16 @@ const testimonials = [
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "Wetzels",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Web based app to keep track of jobs and projects in a construction company. The app is biult with React and vite and uses a HeidiSQL database.",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "heidisql",
         color: "green-text-gradient",
       },
       {
@@ -215,50 +199,42 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
-    source_code_link: "https://github.com/",
+    image: wetzels,
+    source_code_link: "https://github.com/PNG-studios/Wetzels_Frontend",
   },
   {
-    name: "Job IT",
+    name: "Wrap-xperience",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "Website for a client that wraps kitchens",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "restapi",
-        color: "green-text-gradient",
-      },
-      {
-        name: "scss",
+        name: "tailwindCSS",
         color: "pink-text-gradient",
       },
     ],
-    image: jobit,
-    source_code_link: "https://github.com/",
+    image: wrapxperience,
+    source_code_link: "https://wrap-xperience.nl",
   },
   {
-    name: "Trip Guide",
+    name: "'t Gelukshuys'",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "A project for a client who helps people with their mental health.",
     tags: [
       {
         name: "nextjs",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
-        color: "green-text-gradient",
-      },
-      {
-        name: "css",
+        name: "module css",
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
-    source_code_link: "https://github.com/",
+    image: gelukshuys,
+    source_code_link: "https://github.com/PNG-studios/Wetzels_Frontend",
   },
 ];
 

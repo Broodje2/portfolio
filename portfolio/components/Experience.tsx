@@ -15,8 +15,8 @@ const ExperienceCard = ({ experience }: { experience: any }) => {
   return (
     <VerticalTimelineElement
       contentStyle={{
-        background: "#1d1836",
-        color: "#fff",
+        background: "#A8E5F1",
+        color: "#1E1E1E",
       }}
       contentArrowStyle={{ borderRight: "7px solid  #232631" }}
       date={experience.date}
@@ -24,7 +24,7 @@ const ExperienceCard = ({ experience }: { experience: any }) => {
       icon={
         <div className='flex justify-center items-center w-full h-full'>
           <img
-            src={experience.icon}
+            src={experience.icon.src}
             alt={experience.company_name}
             className='w-[60%] h-[60%] object-contain'
           />
@@ -32,9 +32,9 @@ const ExperienceCard = ({ experience }: { experience: any }) => {
       }
     >
       <div>
-        <h3 className='text-white text-[24px] font-bold'>{experience.title}</h3>
+        <h3 className='text-[#1E1E1E] text-[24px] font-bold'>{experience.title}</h3>
         <p
-          className='text-secondary text-[16px] font-semibold'
+          className='text-[#137082] text-[16px] font-semibold'
           style={{ margin: 0 }}
         >
           {experience.company_name}
@@ -45,7 +45,7 @@ const ExperienceCard = ({ experience }: { experience: any }) => {
         {experience.points.map((point: string, index: number) => (
           <li
             key={`experience-point-${index}`}
-            className='text-white-100 text-[14px] pl-1 tracking-wider'
+            className='text-[#137082]-100 text-[14px] pl-1 tracking-wider'
           >
             {point}
           </li>
@@ -63,7 +63,7 @@ const Experience = () => {
           What I have done so far
         </p>
         <h2 className={`${styles.sectionHeadText} text-center`}>
-          Work Experience.
+          School experience
         </h2>
       </motion.div>
 

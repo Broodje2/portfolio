@@ -1,4 +1,6 @@
-import React, { useEffect, useState } from "react";
+"use client";
+
+import React, { use, useEffect, useState } from "react";
 import { styles } from "@/app/styles";
 import Link from "next/link";
 import { navLinks } from "@/constants";
@@ -7,7 +9,8 @@ export default function Navbar() {
   const [active, setActive] = useState("");
   const [toggle, setToggle] = useState(false);
 
-  var previousScrollPosition = window.pageYOffset;
+  useEffect(() => {
+    var previousScrollPosition = window.pageYOffset;
   window.onscroll = function () {
     var currentScrollPosition = window.pageYOffset;
     if (previousScrollPosition > currentScrollPosition) {
@@ -17,6 +20,7 @@ export default function Navbar() {
     }
     previousScrollPosition = currentScrollPosition;
   };
+  }, []);
 
   return (
     <nav
